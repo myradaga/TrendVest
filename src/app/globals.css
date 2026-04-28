@@ -1,0 +1,145 @@
+:root {
+    --bg-primary: #FFFCF0;
+    /* Cream / Paper */
+    --bg-secondary: #FFFFFF;
+    --bg-card: #FFFFFF;
+
+    --text-primary: #1A1A1A;
+    --text-secondary: #555555;
+
+    /* High Voltage Palette */
+    --color-orange: #FF5400;
+    --color-blue: #2D00F7;
+    --color-pink: #F20089;
+    --color-yellow: #FFD60A;
+    --color-green: #38B000;
+
+    --border-color: #1A1A1A;
+    --glass-border: 2px solid #1A1A1A;
+    /* Thicker, bolder borders */
+}
+
+body {
+    background-color: var(--bg-primary);
+    color: var(--text-primary);
+    margin: 0;
+    padding: 0;
+    font-family: system-ui, -apple-system, sans-serif;
+    -webkit-font-smoothing: antialiased;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+/* Utilities */
+.glass-panel {
+    background: var(--bg-card);
+    border: var(--glass-border);
+    border-radius: 12px;
+    box-shadow: 4px 4px 0px 0px rgba(0, 0, 0, 1);
+    /* Pop Art Shadow */
+}
+
+/* Monospace Utility */
+.font-mono {
+    font-family: 'Courier New', Courier, monospace;
+    letter-spacing: -0.5px;
+    font-weight: 700;
+}
+
+/* Serif Italic Utility */
+.font-serif-italic {
+    font-family: 'Playfair Display', Georgia, serif;
+    font-style: italic;
+    letter-spacing: -0.02em;
+    /* Tighten for elegance */
+    font-weight: 500;
+}
+
+/* Elegant Heading Utility */
+.heading-vogue {
+    font-family: 'Playfair Display', Georgia, serif;
+    font-weight: 400;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    /* Wide tracking for headers */
+}
+
+/* Marquee Animation */
+@keyframes marquee {
+    0% {
+        transform: translateX(100%);
+    }
+
+    100% {
+        transform: translateX(-100%);
+    }
+}
+
+.marquee-container {
+    overflow: hidden;
+    white-space: nowrap;
+    background-color: var(--color-yellow);
+    border-top: 2px solid black;
+    border-bottom: 2px solid black;
+    padding: 0.8rem 0;
+    margin-bottom: 2rem;
+}
+
+.marquee-content {
+    display: inline-block;
+    animation: marquee 20s linear infinite;
+    font-family: 'Arial Black', sans-serif;
+    font-weight: 900;
+    font-size: 1.2rem;
+    text-transform: uppercase;
+    color: black;
+}
+
+.text-green {
+    color: var(--color-green);
+}
+
+.text-red {
+    color: var(--color-pink);
+}
+
+/* Pink for down/negative in this theme */
+.text-blue {
+    color: var(--color-blue);
+}
+
+.text-orange {
+    color: var(--color-orange);
+}
+
+.flex-center {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.btn-primary {
+    background: var(--color-blue);
+    color: white;
+    padding: 16px 32px;
+    border-radius: 50px;
+    /* Pill shape */
+    border: 2px solid black;
+    font-weight: 700;
+    text-transform: uppercase;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    box-shadow: 4px 4px 0px 0px rgba(0, 0, 0, 1);
+}
+
+.btn-primary:hover {
+    transform: translate(-2px, -2px);
+    box-shadow: 6px 6px 0px 0px rgba(0, 0, 0, 1);
+}
